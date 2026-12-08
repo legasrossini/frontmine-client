@@ -1,13 +1,13 @@
 # FrontMine: Cold War
 
-Distribuição oficial do cliente para Minecraft Java 1.20.1 e Forge 47.4.28.
+**Cliente 0.1.0-beta.1** · Minecraft Java 1.20.1, Forge 47.4.28, Java 17 e FrontMine Platform 0.6.0-platform.15. Atualização obrigatória para conectar ao servidor desta versão.
 
-## Instalação
+## Instalação pelo CurseForge
 
-Baixe **FrontMine-Client.zip** nos arquivos da [versão desejada](https://github.com/legasrossini/frontmine-client/releases). No CurseForge, abra Minecraft, selecione **Importar** e escolha o ZIP. O launcher baixa as dependências indicadas no manifesto. Consulte o SHA-256 nos arquivos da versão.
+Baixe o [cliente](https://github.com/legasrossini/frontmine-client/releases/download/v0.1.0-beta.1/FrontMine-Client.zip) e confira o [SHA-256](https://github.com/legasrossini/frontmine-client/releases/download/v0.1.0-beta.1/SHA256SUMS.txt). No aplicativo CurseForge, abra Minecraft, clique em Importar e selecione o ZIP. Aguarde o launcher baixar os mods antes de jogar. Use Java 17 de 64 bits. O alvo inicial de memória é 4 GB, com 6 GB sugeridos para o perfil completo. O desempenho varia com o computador.
 
-## Atualizações
+## Atualização
 
-Compare a versão e leia o changelog antes de atualizar. Para uma instalação nova, importe o ZIP em um perfil separado. O manifesto de mods e os créditos acompanham cada release. Para jogar em multiplayer, use a versão indicada pelo servidor.
+Feche o jogo e consulte o [histórico](CHANGELOG.md). Para manter sua instalação anterior, importe a nova versão como outro perfil. Com Python 3.12 ou superior no Windows, você também pode baixar o [atualizador opcional](https://github.com/legasrossini/frontmine-client/releases/download/v0.1.0-beta.1/FrontMine-Atualizador.pyz) e executar `py FrontMine-Atualizador.pyz --perfil "pasta do perfil"`. A opção `--rollback` restaura os arquivos da última atualização. Consulte as [dependências e créditos](https://github.com/legasrossini/frontmine-client/releases/download/v0.1.0-beta.1/MODS-MANIFEST.json).
 
 [Site oficial](https://legasrossini.github.io/frontmine-site/)
