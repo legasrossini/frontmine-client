@@ -1,5 +1,16 @@
 # Histórico do cliente
 
+## 0.8.0 · Platform 0.8.0
+
+### Novidades
+
+- Mathsuy é um NPC com modelo 3D de blazer preto e camiseta cinza-chumbo. Clique com o botão direito perto dele para iniciar a dança. Ele volta à pose inicial ao terminar.
+
+### Limitações conhecidas
+
+- O modelo e a animação usam GeckoLib, já incluída no manifesto do pack oficial.
+
+
 ## 0.7.0 · Platform 0.7.0
 
 ### Novidades
