@@ -1,5 +1,28 @@
 # Histórico do cliente
 
+## 0.9.0 · Platform 0.9.0
+
+### Novidades
+
+- Os líderes de facção abrem o próprio cartão e oferecem troca por 1.000.000 FM$ da conta pessoal. A troca de profissão custa 500.000 FM$ sem intervalo. As primeiras escolhas são gratuitas.
+
+### Melhorias
+
+- Banco, Recrutador e Comerciante ganharam painéis com a identidade do FrontMine, indicadores de saldo, seleção de mercenários e loja com busca e ordenação.
+- As confirmações bancárias, contratações e compras mostram os valores e taxas do servidor em uma tela de revisão.
+- Os títulos dos cartões de facção e profissão usam Inter, são maiores e ficam centralizados. Capitalistas ficam à esquerda.
+
+### Correções
+
+- Os líderes são imunes a dano. A invocação de NPC por jogador posiciona a entidade no bloco à frente, virada para o operador. A remoção exige operador e mira no NPC nesse bloco.
+- O Bandido Armado tem pose de empunhadura própria para a UMP45. Bandidos e demais hostis se poupam mutuamente.
+
+### Limitações conhecidas
+
+- Pré-release para homologação. A empunhadura em combate e os cenários completos de gameplay seguem para os testes manuais.
+- A operação veicular depende do modelo, do assento, da autorização e das configurações de Superb Warfare ou Pax Naval. O retorno do A-10A continua experimental.
+
+
 ## 0.8.0 · Platform 0.8.0
 
 ### Novidades
