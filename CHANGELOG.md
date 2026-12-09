@@ -1,5 +1,48 @@
 # Histórico do cliente
 
+## 0.6.2 · Platform 0.6.2
+
+### Novidades
+
+- O rádio passa a ter uma central com Visão geral, Mercenários, Esquadrões, Veículos, Favoritos, Busca global e Preferências. A visão geral mostra efetivo, sinal, feridos, veículos no alcance e atividade.
+- A ficha presencial do mercenário tem Inventário, Comportamento, Habilidades e Embarque. O rádio consulta armas, armadura e mochila em modo somente leitura. Equipar e retirar itens exige interação presencial autorizada.
+- A Frota mostra veículos por tipo, distância, assentos livres, ocupados ou reservados, funções disponíveis e telemetria quando a integração fornece os dados. O rádio permite embarcar, trocar assentos, desembarcar e enviar ordens à tripulação.
+- O Military inclui 24 arquivos de voz em OGG para as variantes masculina e feminina. Eles cobrem ordens de deslocamento, embarque, desembarque e eventos de combate ou confirmação.
+
+### Melhorias
+
+- A central tem navegação recolhível, painéis redimensionáveis e rolagem interna. Busca contextual, filtros, agrupamento, ordenação, modos de lista e colunas são ajustáveis pelo mouse, com preferências persistentes.
+- Favoritos podem ser fixados e reordenados. O favorito de um esquadrão acompanha sua identidade ao renomeá-lo.
+- O rádio mantém a ordem vigente, o estado operacional e a fila em campos separados. Mostra o motivo do impedimento e o recibo das ordens, inclusive os resultados por mercenário.
+- Nos esquadrões, é possível criar grupos, adicionar e remover integrantes e comandar todos juntos. Uma ordem aplicada depois substitui a anterior para os integrantes atendidos.
+- A patrulha de esquadrão oferece Padrão, Coluna, Linha e Individual. O grupo reajusta posições e referências quando o guia muda ou um integrante precisa desviar.
+- As autorizações de alvo podem ser ligadas e desligadas e a prioridade pode ser reordenada por arraste. O topo da lista tem maior prioridade. A mesma ordem vale para a aquisição de alvos nas funções compatíveis.
+- A ficha presencial ganhou slider de raio, lápis para renomear, lista de veículos próximos e nomes amigáveis de dimensão. O rádio distingue carros, blindados, helicópteros, aviões, embarcações e postos fixos por ícone.
+- Ficha e rádio usam os mesmos ícones cinza nos encaixes vazios. Os itens ocupados aparecem com seu ícone original. Os encaixes das duas mãos e da armadura ficam em linha, separados da mochila.
+- Cabeça da skin, facção, posição, mochila, armadura, velocidade e níveis efetivos seguem os dados de cada mercenário. Habilidades usam nível inteiro, sem barra de XP. A ficha distingue capitalistas em azul e comunistas em vermelho.
+- A consulta de equipamento mostra os dois encaixes de mão, munição carregada e reserva quando informadas, durabilidade e compatibilidade, além das dicas dos itens.
+- Artilheiros podem operar postos fixos compatíveis do Superb Warfare, incluindo MK42 e TOW. Em assentos compatíveis, a opção de arma pessoal usa a arma e a munição do mercenário.
+- Soldados podem repousar em regiões sem jogadores. A política do servidor controla os drops e a experiência quando criaturas são derrotadas exclusivamente por soldados.
+- O servidor valida o alcance de interação direta. Administradores podem consultar a atividade do Military, os chunks carregados e ocorrências recentes de auditoria.
+- O Server Pack apresenta padrões para AntiXray e âncoras do Mekanism. A validação dos pacotes confere conjuntos de dependências por lado, os seis módulos e os hashes de Client e Server.
+
+### Correções
+
+- O servidor valida dono, alcance e sessão para abrir ou editar a ficha presencial. Os canais do rádio verificam posse do aparelho, sessão e sequência dos pedidos.
+- Na patrulha veicular, avanço e marcha à ré mantêm uma manobra por tempo suficiente. Se o veículo deixar de progredir, a IA tenta recuperar a rota, procura outro ponto e informa impedimentos.
+- Durante o embarque, o mercenário pode contornar veículos e o casco antes de se aproximar do assento. As reservas são revalidadas e são liberadas quando deixam de ser válidas.
+- Veículos terrestres e embarcações respeitam o espaço de giro, a folga para ré e a geometria do casco. Comboios de um esquadrão podem acompanhar um veículo de referência. Navios Pax Naval compatíveis revalidam autorização e saída segura.
+- A tripulação aguarda pouso estável antes de se aproximar de aeronaves. Em avarias, a evacuação respeita a disponibilidade de uma saída segura.
+- A primeira escolha de profissão é gratuita. Trocas pagas usam FM$ da conta pessoal do Economy e registram débito e profissão na mesma transação. O padrão é 64 FM$.
+- Os efeitos de fome por frio e sede por calor do Legendary Survival Overhaul aplicam o ajuste de facção ao jogador atingido. O Economy registra pedidos recusados por excesso de operações da sessão sem repetir avisos a cada tentativa.
+
+### Limitações conhecidas
+
+- Helicópteros e navios Pax Naval compatíveis têm condução habilitada por padrão. A operação continua sujeita ao modelo, ao assento e à configuração.
+- O retorno em asa fixa vem habilitado por padrão e continua experimental. A opção se limita ao A-10A com pista reta e área carregada. As rotas navais não atravessam trechos descarregados.
+- O uso de armas e de estações embarcadas depende da autorização, da munição e das condições de disparo. O suporte descrito é para modelos e postos compatíveis.
+
+
 ## 0.6.1 · Platform 0.6.1
 
 ### Novidades
