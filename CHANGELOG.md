@@ -1,5 +1,22 @@
 # Histórico do cliente
 
+## 0.7.0 · Platform 0.7.0
+
+### Novidades
+
+- Os representantes Capitalista e Comunista têm modelos 3D próprios e abrem o cartão e a confirmação da sua facção. A escolha continua permanente e é validada pelo servidor.
+- Os Hostiles ganham três perfis. O Bandit Gun usa UMP45 com reserva infinita e recarga normal. O Bandit Sword usa espada de netherita. O Bandit Bomb usa lenço vermelho, avisa com bipes mais rápidos na aproximação e detona as cargas do colete.
+
+### Melhorias
+
+- As telas de escolha de facção, escolha inicial de profissão e troca de profissão recebem a identidade visual do FrontMine, com tipografia, arte e confirmação redesenhadas. As regras e o custo da troca de profissão são preservados.
+- A explosão do Bandit Bomb tem potência 6, o dobro de um Creeper comum. A destruição de blocos depende de mobGriefing e respeita as proteções territoriais e regionais.
+
+### Limitações conhecidas
+
+- Os visuais 3D dos Bandits usam GeckoLib. A M4A1, a AK-47 e a RPG-7 decorativas aparecem quando os respectivos recursos do TaCZ estão carregados no cliente. Em uma instalação sem a UMP45, o Bandit Gun usa espada de pedra.
+
+
 ## 0.6.2 · Platform 0.6.2
 
 ### Novidades
