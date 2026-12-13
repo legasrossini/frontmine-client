@@ -1,5 +1,16 @@
 # Histórico do cliente
 
+## 0.10.42 · Platform 0.10.42
+
+### Melhorias
+
+- O Banco ganhou painel translúcido, confirmação de operações e extrato com detalhes.
+
+### Limitações conhecidas
+
+- Pré-release para jogar com o anfitrião e homologar as mudanças da série 0.10 em grupo.
+
+
 ## 0.9.0 · Platform 0.9.0
 
 ### Novidades
