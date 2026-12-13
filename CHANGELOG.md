@@ -1,5 +1,36 @@
 # Histórico do cliente
 
+## 0.10.45 · Platform 0.10.45
+
+### Novidades
+
+- O dono pode ajustar a altura de cruzeiro do helicóptero de 6 a 40 blocos em Embarque, com 10 por padrão.
+- Tripulantes com paraquedas na mochila podem saltar em uma emergência aérea e planam na direção do ponto fixo quando o caminho permite.
+- Mercenários podem embarcar e conduzir a Ovelha Voadora. O assento aberto do piloto aceita a arma pessoal durante voo estável.
+
+### Melhorias
+
+- O Recrutador, a ficha do mercenário e o Rádio receberam ajustes de leitura e alinhamento. O Elite tem novas skins masculina e feminina. O dono pode marcar pontos de abastecimento e habilitar a recarga automática para o motorista ou piloto.
+- Sem uma estação disponível, o condutor pode usar a carga dos pacotes de bateria na mochila. O helicóptero reduz a deriva em curvas e o passageiro com arma pessoal também procura alvos abaixo da aeronave.
+- Carros e tanques podem combinar ré e direção quando há espaço para o casco. O piloto do helicóptero amortece a deriva lateral durante a aproximação e perto do limite de patrulha.
+
+### Correções
+
+- A aproximação ao pouso desacelera com a distância. O retorno para abastecer espera o estacionamento ou o pouso antes de retomar a ordem anterior.
+- Armas pessoais do Superb Warfare disparam a partir do assento do passageiro e respeitam a trajetória livre e os limites de mira do veículo.
+- O piloto volta a usar a curva normal depois de reduzir a velocidade no ar.
+- O motorista mantém o desvio escolhido até passar pelo obstáculo e retomar a rota.
+- O sistema verifica a dispersão dos disparos perto de cada tripulante e impede o tiro quando alguém cruza a trajetória.
+- A descida de paraquedas aplica uma deriva controlada na direção do ponto fixo quando há espaço livre.
+- Na ejeção por trava de míssil, o mercenário tenta se afastar primeiro da aeronave antes de planar ao ponto fixo.
+- O Embarque da Ovelha Voadora mostra as opções de altura e arma pessoal em linhas distintas.
+
+### Limitações conhecidas
+
+- Pré-release para teste em grupo pela Radmin VPN.
+- Carros e tanques podem parar em curvas fechadas ou quando o desvio não encontra espaço para o casco. A pilotagem de asa fixa está em teste apenas no A-10A, em pista reta.
+
+
 ## 0.10.44 · Platform 0.10.44
 
 ### Melhorias
