@@ -1,5 +1,20 @@
 # Histórico do cliente
 
+## 0.10.43 · Platform 0.10.43
+
+### Melhorias
+
+- No mapa oficial, fale com um dos líderes no porta-aviões para escolher a facção. A profissão é escolhida em seguida.
+
+### Correções
+
+- A abertura de conta do Banqueiro tem texto centralizado. Na Loja do Comerciante, a busca usa a fonte da tela e a aba Minhas ordens aparece completa.
+
+### Limitações conhecidas
+
+- Pré-release para homologação em grupo.
+
+
 ## 0.10.42 · Platform 0.10.42
 
 ### Melhorias
