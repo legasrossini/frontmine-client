@@ -1,5 +1,41 @@
 # Histórico do cliente
 
+## 0.10.46 · Platform 0.10.46
+
+### Novidades
+
+- Nas Ordens do mercenário, o dono pode alternar os modos nativos da arma equipada. No Embarque do Rádio, uma seleção em grupo pode definir a mesma altura de cruzeiro para pilotos compatíveis.
+- Durante Patrulhar, pilotos agressivos de helicóptero ou Ovelha Voadora podem aproximar a tripulação armada de um monstro autorizado dentro do perímetro e depois retomar o circuito. Seguir continua priorizando o proprietário.
+- A-10A e J-16 oferecem um voo reto experimental pela ordem Patrulhar. Cada voo exige pista validada para decolagem e pouso e termina com o avião parado.
+
+### Melhorias
+
+- Carros e tanques procuram um desvio que permita voltar ao trecho de patrulha e desaceleram nas curvas. O mercenário pode recorrer à bateria da mochila quando a estação fica inacessível ou a carga restante não cobre a viagem. O Elite masculino usa o corpo Slim.
+- Se uma interação ou quebra de bloco for bloqueada antes da escolha de facção, o jogo orienta a procurar o líder Capitalista ou Comunista no porta-aviões.
+- Metralhadoras usam a cadência do modo nativo do TaCZ. A ordem Seguir preserva a formação mesmo com postura Agressiva. Em contato, o mercenário pode sacar uma arma corpo a corpo da mochila e depois reequipar o fuzil, ou recuar para recuperar uma linha de tiro. Mercenários a pé tratam ferimentos com kits médicos do LR Tactical disponíveis na mochila.
+- A lista do Rádio mostra o nome do veículo e a distância dos mercenários embarcados. Nomes abreviados aparecem por inteiro na dica.
+- Ordens tem rolagem e uma seção própria de Modos de tiro. Os mercenários podem seguir o dono a até 160 blocos em terreno carregado e indicam Impedido quando a rota fica bloqueada. Embarque oferece Segurar decolagem, para aguardar os passageiros com a aeronave no chão.
+- O Rádio explica como fazer o piloto pousar na posição do jogador. A arma pessoal disponível aparece em verde no cartão de Embarque.
+- As rotas terrestres consideram a altura de degrau permitida pelo veículo, o piso e a folga acima do casco. A condução aproveita trechos retos e livres para acelerar.
+- Helicópteros podem voar mais rápido em cruzeiro e continuam a reduzir a velocidade na aproximação de pouso e nos limites de patrulha.
+- Ao inverter o sentido em Seguir, tanques freiam com o controle nativo antes de girar. O planejamento de degraus mede a altura a partir do piso e distingue uma parede alta.
+- Elites podem engajar a até 112 blocos em distância tridimensional. O disparo de TaCZ a pé ou embarcado verifica o trajeto até a posição atual do alvo, inclusive durante uma rajada.
+- A condução mantém o freio do tanque enquanto a rota está bloqueada e pode retomar a patrulha depois de contornar obstáculos. Pilotos usam a arma da cabine compatível com munição da mochila e aguardam uma trajetória livre. A-10A e J-16 aceitam um novo destino de pouso em voo dentro da pista validada. Bandidos revidam contra o mob que os feriu.
+
+### Correções
+
+- Os avisos de abertura de conta e de resultado das operações do Banco ficam centralizados com os ícones. Se o depósito informado exceder o dinheiro em mãos, o Banco deposita o valor disponível.
+- Fixar aqui registra a posição do jogador como ponto de retorno. Mercenários a pé podem voltar por etapas se o caminho direto ultrapassar o alcance da busca local.
+- O copiloto prepara uma arma pessoal autorizada da mão secundária com munição real. O Embarque indica se faltam munição ou requisitos de equipamento ou se a linha de tiro está bloqueada. O TaCZ verifica a trajetória pela origem nativa do disparo.
+- O mercenário pode atirar de um assento compatível mesmo quando o próprio casco está na linha de tiro. O veículo de origem é protegido do disparo. O arco do assento, os obstáculos e os aliados continuam sendo verificados.
+- O paraquedas nativo fica visível para os jogadores enquanto o mercenário está descendo com ele aberto.
+- Mercenários podem atirar a curta distância quando a trajetória está livre. Uma arma branca ou o recuo servem para os casos em que a sobreposição ou uma obstrução impede o disparo.
+
+### Limitações conhecidas
+
+- Asa fixa experimental exige pista reta de 330 blocos. O redirecionamento em voo foi verificado no A-10A. O TOM-6 e as demais aeronaves ainda precisam de validação por modelo.
+
+
 ## 0.10.45 · Platform 0.10.45
 
 ### Novidades
