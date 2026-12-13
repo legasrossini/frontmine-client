@@ -1,5 +1,16 @@
 # Histórico do cliente
 
+## 0.10.44 · Platform 0.10.44
+
+### Melhorias
+
+- Na nova cópia do mapa oficial, os blocos do porta-aviões vêm protegidos e monstros não surgem dentro da área. A proteção dos blocos pode ser pausada para editar a construção.
+
+### Limitações conhecidas
+
+- Pré-release para homologação em grupo.
+
+
 ## 0.10.43 · Platform 0.10.43
 
 ### Melhorias
