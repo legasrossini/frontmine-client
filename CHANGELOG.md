@@ -1,5 +1,24 @@
 # Histórico do cliente
 
+## 0.10.48 · Platform 0.10.48
+
+### Novidades
+
+- Em Rádio → Veículos, Ejetar passageiros ordena o salto dos seus passageiros com paraquedas na mochila. O piloto fica a bordo e o Rádio informa o resultado por integrante.
+
+### Melhorias
+
+- A pilotagem dos mercenários usa alvos de velocidade maiores em voo, mantém avanço em curvas comuns e ajusta a frenagem e a descida no retorno para pouso.
+
+### Correções
+
+- O piloto tenta outro ponto de patrulha quando o trajeto falha. Ao apoiar um atirador, procura um ângulo lateral e limita o tempo da tentativa antes de retomar a rota.
+
+### Limitações conhecidas
+
+- O salto exige altura livre e paraquedas utilizável. Salto coletivo, curvas e pouso ainda precisam de homologação em jogo por modelo de aeronave.
+
+
 ## 0.10.47 · Platform 0.10.47
 
 ### Novidades
