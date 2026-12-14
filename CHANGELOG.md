@@ -1,5 +1,33 @@
 # Histórico do cliente
 
+## 0.10.47 · Platform 0.10.47
+
+### Novidades
+
+- O Recrutador oferece o Especialista por 60.000 FM$, com Combate e Resistência 120, 50 HP, mochila de 36 espaços, duas skins de terno e escalada animada de até dois blocos em bordas compatíveis.
+- Configure Lutar ou Fugir quando faltar munição. Ao lutar, o mercenário procura uma arma disponível, depois uma arma corpo a corpo e, por último, combate desarmado.
+
+### Melhorias
+
+- As quatro categorias têm velocidades, dano desarmado, percepção, alcance de tiro e tempos de reação próprios. A ficha do Recrutador mostra avistamento, alcance, escalada e dano. O dano elegível considera o Combate fixo pelo MMO.
+- O Especialista procura outra linha para contatos confirmados e pode mudar de posto agachado durante o alerta, com validação da cobertura ao longo da rota.
+- Mercenários a pé usam cobertura e postura baixa conforme o terreno, reagem a fogo cruzado e compartilham avistamentos confirmados na equipe.
+- O esquadrão conserva apoio durante o flanco, mantém memória do último contato e procura aberturas diferentes quando uma rota falha.
+- Resposta de curvas e retorno por categoria de veículo, com manobras de ré quando aplicável, navegação de barcos e ajustes de voo, pouso e armas em assentos compatíveis.
+
+### Correções
+
+- Aproximação e embarque de mercenários consideram a água e as bordas do cais. Aeronaves ajustam a lógica de pista e de abortar decolagem, e a ejeção usa o paraquedas quando equipado.
+- Mercenários a pé conseguem seguir por escadas estreitas em rotas alcançáveis.
+- Ao editar o nome de um esquadrão no rádio, confirmar e excluir têm controles separados.
+- A área protegida do porta-aviões bloqueia colocar blocos, além de quebrá-los, enquanto a proteção de construção estiver ligada.
+
+### Limitações conhecidas
+
+- O primeiro avistamento ainda varia com a geometria do abrigo. As rodadas locais não demonstram superioridade universal da IA.
+- Decolagem e pouso de asa fixa dependem de pista e do modelo. A cobertura por modelo de veículo não foi exaustiva nesta prévia.
+
+
 ## 0.10.46 · Platform 0.10.46
 
 ### Novidades
